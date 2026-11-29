@@ -1,0 +1,3 @@
+'LeanHuntWX.erdos_saks_sos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanHuntSeinsche.seinsche' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanHuntKM.karthick_maffray_C5' depends on axioms: [propext, Classical.choice, Quot.sound]

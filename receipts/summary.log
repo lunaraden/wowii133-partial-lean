@@ -1,0 +1,57 @@
+formal-conjectures d8d031d4998c78575159ccab9a7a9e95ce043883
+toolchain leanprover/lean4:v4.33.1
+=== C133Week start 12:58:08
+=== C133Week exit 0 12:58:20 errors=0
+=== WangXuAxioms start 12:58:20
+=== WangXuAxioms exit 0 12:58:33 errors=0
+=== Base start 12:58:33
+=== Base exit 0 12:59:43 errors=0
+=== Part01 start 12:59:43
+=== Part01 exit 0 13:02:16 errors=0
+=== Part02 start 13:02:16
+=== Part02 exit 0 13:05:12 errors=0
+=== Part03 start 13:05:12
+=== Part03 exit 0 13:07:48 errors=0
+=== Part04 start 13:07:48
+=== Part04 exit 0 13:10:25 errors=0
+=== Part05 start 13:10:25
+=== Part05 exit 0 13:13:03 errors=0
+=== Part06 start 13:13:03
+=== Part06 exit 0 13:15:53 errors=0
+=== Part07 start 13:15:53
+=== Part07 exit 0 13:18:57 errors=0
+=== Part08 start 13:18:57
+=== Part08 exit 0 13:21:46 errors=0
+=== Part09 start 13:21:46
+=== Part09 exit 0 13:24:21 errors=0
+=== Part10 start 13:24:21
+=== Part10 exit 0 13:27:30 errors=0
+=== Part11 start 13:27:30
+=== Part11 exit 0 13:30:16 errors=0
+=== Part12 start 13:30:16
+=== Part12 exit 0 13:34:08 errors=0
+=== C133Week8 start 13:34:08
+=== C133Week8 exit 0 13:34:24 errors=0
+C133Week: 10 #print axioms lines, 10 reports, 0 outside the standard three, 0 errors: OK
+WangXuAxioms: 3 #print axioms lines, 3 reports, 0 outside the standard three, 0 errors: OK
+C133Week8: 58 #print axioms lines, 58 reports, 0 outside the standard three, 0 errors: OK
+scanned 17 files, 837652 lines
+  (inside a comment, not code) src/StatementCheck.lean:11
+  (inside a comment, not code) src/WangXuAxioms.lean:397
+  sorry/admit/native_decide/sorryAx: 0; axiom/opaque/unsafe/extern/implemented_by declarations: 0
+  set_option in use: linter.unusedSectionVars (15), linter.unusedVariables (14), maxHeartbeats (5884), maxRecDepth (5884)
+RESULT: PASS
+=== C133Week8.olean start 13:34:44
+=== C133Week8.olean exit 0 13:34:59 errors=0
+=== StatementCheck start 13:34:59
+=== StatementCheck exit 0 13:35:13 errors=0
+C133Week: 10 #print axioms lines, 10 reports, 0 outside the standard three, 0 errors: OK
+WangXuAxioms: 3 #print axioms lines, 3 reports, 0 outside the standard three, 0 errors: OK
+C133Week8: 58 #print axioms lines, 58 reports, 0 outside the standard three, 0 errors: OK
+StatementCheck: 7 #print axioms lines, 7 reports, 0 outside the standard three, 0 errors: OK
+scanned 17 files, 837652 lines
+  (inside a comment, not code) src/StatementCheck.lean:11
+  (inside a comment, not code) src/WangXuAxioms.lean:397
+  sorry/admit/native_decide/sorryAx: 0; axiom/opaque/unsafe/extern/implemented_by declarations: 0
+  set_option in use: linter.unusedSectionVars (15), linter.unusedVariables (14), maxHeartbeats (5884), maxRecDepth (5884)
+RESULT: PASS
